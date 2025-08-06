@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Business Name</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background: #004080;
+      color: white;
+      padding: 1rem 2rem;
+    }
+
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: #0066cc;
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero button {
+      padding: 0.75rem 1.5rem;
+      background: white;
+      color: #0066cc;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 4rem 2rem;
+    }
+
+    .about,
+    .services,
+    .contact {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .services-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .service {
+      flex: 1 1 30%;
+      background: white;
+      padding: 1rem;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+
+      .services-list {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bel Tech Solutions </h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Your Business</h2>
+    <p>We provide the best solutions to grow your business.</p>
+    <button>Get Started</button>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>We are a team of professionals committed to helping businesses succeed through innovative strategies and top-notch services.</p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="services-list">
+      <div class="service">
+        <h3>Consulting</h3>
+        <p>Expert advice to improve your business performance and efficiency.</p>
+      </div>
+      <div class="service">
+        <h3>Marketing</h3>
+        <p>Strategic marketing plans to increase your visibility and reach.</p>
+      </div>
+      <div class="service">
+        <h3>Support</h3>
+        <p>Reliable support and customer service solutions for your company.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions or want to work with us? Reach out today!</p>
+    <p>Email: contact@yourbusiness.com</p>
+    <p>Phone: (123) 456-7890</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Your Business Name. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
